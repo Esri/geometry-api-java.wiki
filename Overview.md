@@ -1,7 +1,7 @@
 Welcome to the geometry-api-java wiki!
 
 ## Native Geometry Types:
-* Polygon
+*[Polygon](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Polygon.html)
 * Polyline
 * MultiPoint
 * Point
