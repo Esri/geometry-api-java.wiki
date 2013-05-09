@@ -23,11 +23,12 @@ Also included are OGC Wrappers that provide OGC geometry types - [OGCPolygon][],
 ## List of the Operations
 
 ### Topological operations
-Boolean operations on native geometry types
-* [Union](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorUnion.html)
-* [Intersection](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorIntersection.html)
+Boolean operations on Polygons, Polylines, Points and MultiPoints
+* [Cut]:(http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorCut.html)
 * [Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDifference.html)
+* [Intersection](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorIntersection.html)
 * [Symmetric Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSymmetricDifference.html)
+* [Union](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorUnion.html)
 
 ### Validation
 * [Simplify][] - validates and fixes the geometry to be correct for storage in geodatabase
@@ -63,7 +64,6 @@ Boolean operations on native geometry types
 * [Buffer][] - creates buffer polygon around the given geometry
 * [Clip][] - clips geometries with a 2-dimensional envelope
 * [Convex Hull][] - creates the convex hull of a given geometry
-* [Cut][] - splits a polyline or polygon where it crosses a cutting polyline
 * [Densify][] - densifies geometries by plotting points between existing vertices
 * [Distance][] - calculates the distance between two geometries
 * [Generalize][] - simplifies geometries using the Douglas-Peucker algorithm
@@ -76,7 +76,6 @@ Boolean operations on native geometry types
 [buffer]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorBuffer.html
 [clip]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorClip.html
 [convex hull]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorConvexHull.html
-[cut]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorCut.html
 [densify]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDensifyByLength.html
 [distance]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDistance.html
 [generalize]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorGeneralize.html
