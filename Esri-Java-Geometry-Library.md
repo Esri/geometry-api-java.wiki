@@ -1,4 +1,4 @@
-Welcome to the geometry-api-java wiki!
+Welcome to the Esri Java Geometry Library wiki!
 
 ## Native Geometry Types
 * [Polygon](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Polygon.html)
