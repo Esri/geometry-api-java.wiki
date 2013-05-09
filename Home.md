@@ -24,7 +24,7 @@ Also included are OGC Wrappers that provide OGC geometry types - [OGCPolygon][],
 
 ### Topological operations
 Boolean operations on Polygons, Polylines, Points and MultiPoints
-* [Cut]:(http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorCut.html)
+* [Cut](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorCut.html)
 * [Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDifference.html)
 * [Intersection](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorIntersection.html)
 * [Symmetric Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSymmetricDifference.html)
