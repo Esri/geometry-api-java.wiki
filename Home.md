@@ -30,10 +30,10 @@ Boolean operations on native geometry types
 * [Symmetric Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSymmetricDifference.html)
 
 ### Validation
-* [Simplify][] - validates and fixes geometry to be correct for storage in geodatabase
-* [IsSimple][] - validates geometry to be correct for storage in geodatabase
-* [Simplify with OGC restrictions][simplifyogc] - validates and fixes geometry to be correct according to OGC rules
-* [IsSimple with OGC restrictions][issimpleogc] - checks if geometry is correct according to OGC rules
+* [Simplify][] - validates and fixes the geometry to be correct for storage in geodatabase
+* [IsSimple][] - validates the geometry to be correct for storage in geodatabase
+* [Simplify with OGC restrictions][simplifyogc] - validates and fixes the geometry to be correct according to OGC rules
+* [IsSimple with OGC restrictions][issimpleogc] - checks if the geometry is correct according to OGC rules
 
 [simplify]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSimplify.html
 [issimple]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSimplify.html
