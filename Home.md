@@ -1,6 +1,6 @@
 Welcome to the geometry-api-java wiki!
 
-## Native Geometry Types:
+## Native Geometry Types
 * [Polygon](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Polygon.html)
 * [Polyline](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Polyline.html)
 * [Point](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Point.html)
@@ -45,13 +45,18 @@ Also included are OGC Wrappers that provide OGC geometry types - [OGCPolygon](ht
 * [From WKB](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromWkb.html), [To WKB](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToWkb.html)
 
 ###Other
-* Buffer - produces buffer polygons around geometries
-* Offset - creates geometries that are offset from the input geometries by a given distance 
-* Generalize - Douglas–Peucker algorithm
-* Proximity - find the closest point
-* Distance - find the distance between two geometries
-* Quad tree structure
-* Geodesic distance on Earth (WGS84, see geodesicDistanceOnWGS84)
+* [Boundary](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorBoundary.html) - creates a geometry that is the boundary of a given geometry
+* [Buffer ](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorBuffer.html) - produces buffer polygons around geometries
+* [Clip](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorClip.html) - clips geometries with a 2-dimensional envelope
+* [Convex Hull](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorConvexHull.html) - creates the convex hull of a given geometry
+* [Cut](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorCut.html) - splits a polyline or polygon where it crosses a cutting polyline
+* [Densify](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDensifyByLength.html) - densifies geometries by plotting points between existing vertices
+* [Distance](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDistance.html) - calculates the distance between two geometries
+* [Generalize](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorGeneralize.html) - simplifies geometries using the Douglas-Peucker algorithm
+* [Offset](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorOffset.html) - creates geometries that are offset from the input geometries by a given distance 
+* [Proximity](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorProximity2D.html) - finds the closest point
+* [Quadtree structure](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/QuadTree.html) - can be used for spatial indexing
+* [Geodesic distance on Earth](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/GeometryEngine.html) (see geodesicDistanceOnWGS84 in GeometryEngine) - calculates the shortest distance between two points on the WGS84 spheroid
 
 
 
