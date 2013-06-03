@@ -21,7 +21,7 @@ Also included are OGC Wrappers that provide OGC geometry types - [OGCPolygon][],
 [ogcmultipoint]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/ogc/OGCMultiPoint.html
 [ogcgeometrycollection]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/ogc/OGCConcreteGeometryCollection.html
 
-## List of the Operations
+## List of Operations
 
 ### Topological operations
 Boolean operations on Polygons, Polylines, Points and MultiPoints
