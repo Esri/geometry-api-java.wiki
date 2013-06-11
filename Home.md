@@ -22,6 +22,7 @@ Also included are OGC Wrappers that provide OGC geometry types - [OGCPolygon][],
 [ogcgeometrycollection]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/ogc/OGCConcreteGeometryCollection.html
 
 ## List of Operations
+In geometry-api-java, the geometry is planar with the exception of GeometryEngine.geodesicDistanceOnWGS84.  The X/Y values are considered on an infinite plane, and all operations are executed based on that assumption.
 
 ### Topological operations
 Boolean operations on Polygons, Polylines, Points and MultiPoints
