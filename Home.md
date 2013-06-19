@@ -54,7 +54,7 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 * [Touches](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorTouches.html)
 * [Within](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorWithin.html)
 
-##Import/Export operations
+### Import/Export operations
 * [From Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromESRIShape.html), [To Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToESRIShape.html)
 * [From REST Json](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromJson.html), [To REST Json](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToJson.html)
 * [From GeoJson](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromGeoJson.html)
