@@ -61,7 +61,7 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 * [From WKT](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromWkt.html), [To WKT](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToWkt.html)
 * [From WKB](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromWkb.html), [To WKB](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToWkb.html)
 
-###Other
+### Other operations
 * [Boundary][] - creates a geometry that is the boundary of a given geometry
 * [Buffer][] - creates buffer polygon around the given geometry
 * [Clip][] - clips geometries with a 2-dimensional envelope
