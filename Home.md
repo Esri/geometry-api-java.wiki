@@ -77,7 +77,7 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 * [Geodesic Distance][] (see geodesicDistanceOnWGS84 in GeometryEngine) - calculates the shortest distance between two points on the WGS84 spheroid
 
 [boundary]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorBoundary.html
-[buffer]:http://htmlpreview.github.com/?https://raw.github.com/wiki/Esri/geometry-api-java/Buffer.html
+[buffer]:https://rawgithub.com/wiki/Esri/geometry-api-java/Buffer.html
 [clip]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorClip.html
 [convex hull]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorConvexHull.html
 [densify]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDensifyByLength.html
