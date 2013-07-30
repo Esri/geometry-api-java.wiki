@@ -59,7 +59,7 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 ### Import/Export operations
 * [From Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromESRIShape.html), [To Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToESRIShape.html)
 * [From REST Json](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromJson.html), [To REST Json](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToJson.html)
-* [From GeoJson](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromGeoJson.html)
+* [From GeoJson](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromGeoJson.html), To GeoJson
 * [From WKT](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromWkt.html), [To WKT](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToWkt.html)
 * [From WKB](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromWkb.html), [To WKB](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToWkb.html)
 
