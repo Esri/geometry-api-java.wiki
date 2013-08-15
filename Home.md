@@ -5,7 +5,7 @@ Welcome to the Esri Java Geometry Library wiki!
 
 ## Native Geometry Types
 * [Polygon](http://esri.github.io/geometry-api-java/doc/Polygon.html)
-* [Polyline](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Polyline.html)
+* [Polyline](http://esri.github.io/geometry-api-java/doc/Polyline.html)
 * [Point](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Point.html)
 * [MultiPoint](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/MultiPoint.html)
 * [Envelope](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Envelope.html)
