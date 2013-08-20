@@ -4,10 +4,10 @@ Welcome to the Esri Java Geometry Library wiki!
 [API Reference](http://esri.github.io/geometry-api-java/javadoc/overview-summary.html)
 
 ## Native Geometry Types
-* [Polygon](http://esri.github.io/geometry-api-java/doc/Polygon.html)
+* [Point](http://esri.github.io/geometry-api-java/doc/Point.html)
+* [MultiPoint](http://esri.github.io/geometry-api-java/doc/Multipoint.html)
 * [Polyline](http://esri.github.io/geometry-api-java/doc/Polyline.html)
-* [Point](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Point.html)
-* [MultiPoint](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/MultiPoint.html)
+* [Polygon](http://esri.github.io/geometry-api-java/doc/Polygon.html)
 * [Envelope](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Envelope.html)
 
 Geometries can have attributes Z, M, ID.
