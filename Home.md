@@ -30,7 +30,7 @@ In geometry-api-java, the geometry is planar with the exception of GeometryEngin
 Boolean operations on Polygons, Polylines, Points and MultiPoints
 * [Cut](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorCut.html)
 * [Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDifference.html)
-* [Intersection](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorIntersection.html)
+* [Intersection](http://esri.github.io/geometry-api-java/doc/Intersection.html)
 * [Symmetric Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSymmetricDifference.html)
 * [Union](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorUnion.html)
 
