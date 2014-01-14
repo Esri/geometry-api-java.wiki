@@ -76,6 +76,9 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 * [Quadtree structure][Qtree] - can be used for spatial indexing
 * [Geodesic Distance][] (see geodesicDistanceOnWGS84 in GeometryEngine) - calculates the shortest distance between two points on the WGS84 spheroid
 
+### Accelerators
+* Certain operations can be accelerated to perform faster when a geometry instance is used over and over. This is achieved using the [Operator's](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Operator.html) accelerateGeometry method. Depending on the acceleration degree, the acceleration builds and attaches to the geometry a quad tree and/or a rasterized representation (a hit map). Presently, some relational operators and some topological operators benefit from the acceleration.
+
 [boundary]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorBoundary.html
 [buffer]:http://esri.github.io/geometry-api-java/doc/Buffer.html
 [clip]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorClip.html
