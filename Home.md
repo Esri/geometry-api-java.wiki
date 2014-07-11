@@ -79,6 +79,9 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 ### Accelerators
 * Certain operations can be accelerated to perform faster when a geometry instance is used over and over. This is achieved using the [Operator's](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Operator.html) accelerateGeometry method. Depending on the acceleration degree, the acceleration builds and attaches to the geometry a quad tree and/or a rasterized representation (a hit map). Presently, some relational operators and some topological operators benefit from the acceleration.
 
+### Tolerance
+* Relational, Topological, Validation, and some other operators use XY tolerance (aka cluster tolerance) in processing. The tolerance is used to set the minimum distance between coordinates below which the coordinates are considered equal. The tolerance value is derived from the SpatialReference instance and is around 1 mm. This value should match the default value of tolerance in Geodatabase. When SpatialReference instance is not provided (null), the operators use a small value derived from the bounding box of the geometries participating in the operation. The OperatorSimplify, when used together with a SpatialReference instance, will enforce the tolerance value thus ensuring validity of the generated geometry for storing with Geodatabase.
+
 [boundary]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorBoundary.html
 [buffer]:http://esri.github.io/geometry-api-java/doc/Buffer.html
 [clip]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorClip.html
