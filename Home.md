@@ -47,15 +47,15 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 
 ### Relational operations
 Read [Performing relational operations](http://esri.github.io/geometry-api-java/doc/RelationalOperators.html).
-* [Relate using DE-9IM matrix](http://esri.github.io/geometry-api-java/doc/OperatorRelate.html)
-* [Contains](http://esri.github.io/geometry-api-java/doc/OperatorContains.html)
-* [Crosses](http://esri.github.io/geometry-api-java/doc/OperatorCrosses.html)
-* [Disjoint](http://esri.github.io/geometry-api-java/doc/OperatorDisjoint.html)
-* [Equals](http://esri.github.io/geometry-api-java/doc/OperatorEquals.html)
-* [Intersects](http://esri.github.io/geometry-api-java/doc/OperatorIntersects.html)
-* [Overlaps](http://esri.github.io/geometry-api-java/doc/OperatorOverlaps.html)
-* [Touches](http://esri.github.io/geometry-api-java/doc/OperatorTouches.html)
-* [Within](http://esri.github.io/geometry-api-java/doc/OperatorWithin.html)
+* [Relate using DE-9IM matrix](http://esri.github.io/geometry-api-java/doc/Relate.html)
+* [Contains](http://esri.github.io/geometry-api-java/doc/Contains.html)
+* [Crosses](http://esri.github.io/geometry-api-java/doc/Crosses.html)
+* [Disjoint](http://esri.github.io/geometry-api-java/doc/Disjoint.html)
+* [Equals](http://esri.github.io/geometry-api-java/doc/Equals.html)
+* [Intersects](http://esri.github.io/geometry-api-java/doc/Intersects.html)
+* [Overlaps](http://esri.github.io/geometry-api-java/doc/Overlaps.html)
+* [Touches](http://esri.github.io/geometry-api-java/doc/Touches.html)
+* [Within](http://esri.github.io/geometry-api-java/doc/Within.html)
 
 ### Import/Export operations
 * [From Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromESRIShape.html), [To Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToESRIShape.html)
