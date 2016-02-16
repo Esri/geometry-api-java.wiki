@@ -46,8 +46,8 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 [issimpleogc]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSimplifyOGC.html
 
 ### Relational operations
-Read [Performing relational operations]((http://esri.github.io/geometry-api-java/doc/RelationalOperators.html).
-* [Relate using DE-9IM matrix]((http://esri.github.io/geometry-api-java/doc/OperatorRelate.html)
+Read [Performing relational operations](http://esri.github.io/geometry-api-java/doc/RelationalOperators.html).
+* [Relate using DE-9IM matrix](http://esri.github.io/geometry-api-java/doc/OperatorRelate.html)
 * [Contains](http://esri.github.io/geometry-api-java/doc/OperatorContains.html)
 * [Crosses](http://esri.github.io/geometry-api-java/doc/OperatorCrosses.html)
 * [Disjoint](http://esri.github.io/geometry-api-java/doc/OperatorDisjoint.html)
