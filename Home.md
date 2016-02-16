@@ -46,15 +46,16 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 [issimpleogc]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSimplifyOGC.html
 
 ### Relational operations
-* [Relation using DE-9IM matrix](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorRelate.html)
-* [Contains](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorContains.html)
-* [Crosses](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorCrosses.html)
-* [Disjoint](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDisjoint.html)
-* [Equals](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorEquals.html)
-* [Intersects](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorIntersects.html)
-* [Overlaps](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorOverlaps.html)
-* [Touches](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorTouches.html)
-* [Within](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorWithin.html)
+Read [Performing relational operations]((http://esri.github.io/geometry-api-java/doc/RelationalOperators.html).
+* [Relate using DE-9IM matrix]((http://esri.github.io/geometry-api-java/doc/OperatorRelate.html)
+* [Contains](http://esri.github.io/geometry-api-java/doc/OperatorContains.html)
+* [Crosses](http://esri.github.io/geometry-api-java/doc/OperatorCrosses.html)
+* [Disjoint](http://esri.github.io/geometry-api-java/doc/OperatorDisjoint.html)
+* [Equals](http://esri.github.io/geometry-api-java/doc/OperatorEquals.html)
+* [Intersects](http://esri.github.io/geometry-api-java/doc/OperatorIntersects.html)
+* [Overlaps](http://esri.github.io/geometry-api-java/doc/OperatorOverlaps.html)
+* [Touches](http://esri.github.io/geometry-api-java/doc/OperatorTouches.html)
+* [Within](http://esri.github.io/geometry-api-java/doc/OperatorWithin.html)
 
 ### Import/Export operations
 * [From Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromESRIShape.html), [To Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToESRIShape.html)
@@ -93,6 +94,5 @@ Boolean operations on Polygons, Polylines, Points and MultiPoints
 [proximity]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorProximity2D.html
 [Qtree]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/QuadTree.html
 [geodesic distance]:http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/GeometryEngine.html#geodesicDistanceOnWGS84(com.esri.core.geometry.Point,com.esri.core.geometry.Point)
-
 
 
