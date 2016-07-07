@@ -5,10 +5,10 @@
 
 * ##### **Native Geometry Types**
     _Geometries can have attributes Z, M, ID. All geometries support Affine Transformations in 2D space._
-    * [Point](http://esri.github.io/geometry-api-java/doc/Point.html)
-    * [MultiPoint](http://esri.github.io/geometry-api-java/doc/Multipoint.html)
-    * [Polyline](http://esri.github.io/geometry-api-java/doc/Polyline.html)
-    * [Polygon](http://esri.github.io/geometry-api-java/doc/Polygon.html)
+    * __[Point](http://esri.github.io/geometry-api-java/doc/Point.html)__
+    * __[MultiPoint](http://esri.github.io/geometry-api-java/doc/Multipoint.html)__
+    * __[Polyline](http://esri.github.io/geometry-api-java/doc/Polyline.html)__
+    * __[Polygon](http://esri.github.io/geometry-api-java/doc/Polygon.html)__
     * [Envelope](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Envelope.html)
 
 
@@ -37,7 +37,7 @@ In geometry-api-java, the geometry is planar with the exception of GeometryEngin
     _Boolean operations on Polygons, Polylines, Points and MultiPoints._
     * [Cut](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorCut.html)
     * [Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDifference.html)
-    * [Intersection](http://esri.github.io/geometry-api-java/doc/Intersection.html)
+    * __[Intersection](http://esri.github.io/geometry-api-java/doc/Intersection.html)__
     * [Symmetric Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSymmetricDifference.html)
     * [Union](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorUnion.html)
 
@@ -56,14 +56,14 @@ In geometry-api-java, the geometry is planar with the exception of GeometryEngin
 * ##### **Relational operations**
     _Read [Performing relational operations](http://esri.github.io/geometry-api-java/doc/RelationalOperators.html)._
     * [Relate using DE-9IM matrix](http://esri.github.io/geometry-api-java/doc/Relate.html)
-    * [Contains](http://esri.github.io/geometry-api-java/doc/Contains.html)
-    * [Crosses](http://esri.github.io/geometry-api-java/doc/Crosses.html)
-    * [Disjoint](http://esri.github.io/geometry-api-java/doc/Disjoint.html)
-    * [Equals](http://esri.github.io/geometry-api-java/doc/Equals.html)
-    * [Intersects](http://esri.github.io/geometry-api-java/doc/Intersects.html)
-    * [Overlaps](http://esri.github.io/geometry-api-java/doc/Overlaps.html)
-    * [Touches](http://esri.github.io/geometry-api-java/doc/Touches.html)
-    * [Within](http://esri.github.io/geometry-api-java/doc/Within.html)
+    * __[Contains](http://esri.github.io/geometry-api-java/doc/Contains.html)__
+    * __[Crosses](http://esri.github.io/geometry-api-java/doc/Crosses.html)__
+    * __[Disjoint](http://esri.github.io/geometry-api-java/doc/Disjoint.html)__
+    * __[Equals](http://esri.github.io/geometry-api-java/doc/Equals.html)__
+    * __[Intersects](http://esri.github.io/geometry-api-java/doc/Intersects.html)__
+    * __[Overlaps](http://esri.github.io/geometry-api-java/doc/Overlaps.html)__
+    * __[Touches](http://esri.github.io/geometry-api-java/doc/Touches.html)__
+    * __[Within](http://esri.github.io/geometry-api-java/doc/Within.html)__
 
 * ##### **Import/Export operations**
     * [From Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorImportFromESRIShape.html), [To Esri Shape](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorExportToESRIShape.html)
@@ -74,7 +74,7 @@ In geometry-api-java, the geometry is planar with the exception of GeometryEngin
 
 * ##### **Other operations**
     * [Boundary][] - creates a geometry that is the boundary of a given geometry
-    * [Buffer][] - creates buffer polygon around the given geometry
+    * __[Buffer][]__ - creates buffer polygon around the given geometry
     * [Clip][] - clips geometries with a 2-dimensional envelope
     * [Convex Hull][] - creates the convex hull of a given geometry
     * [Densify][] - densifies geometries by plotting points between existing vertices
