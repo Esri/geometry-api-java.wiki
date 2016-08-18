@@ -9,7 +9,7 @@
     * __[MultiPoint](http://esri.github.io/geometry-api-java/doc/Multipoint.html)__
     * __[Polyline](http://esri.github.io/geometry-api-java/doc/Polyline.html)__
     * __[Polygon](http://esri.github.io/geometry-api-java/doc/Polygon.html)__
-    * [Envelope](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/Envelope.html)
+    * __[Envelope](http://esri.github.io/geometry-api-java/doc/Envelope.html)__
 
 
 * ##### **OGC Geometry Types**
@@ -35,7 +35,7 @@ In geometry-api-java, the geometry is planar with the exception of GeometryEngin
 
 * ##### **Topological operations**
     _Boolean operations on Polygons, Polylines, Points and MultiPoints._
-    * [Cut](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorCut.html)
+    * __[Cut](http://esri.github.io/geometry-api-java/doc/Cut.html)__
     * [Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorDifference.html)
     * __[Intersection](http://esri.github.io/geometry-api-java/doc/Intersection.html)__
     * [Symmetric Difference](http://esri.github.io/geometry-api-java/javadoc/com/esri/core/geometry/OperatorSymmetricDifference.html)
