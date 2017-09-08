@@ -1,7 +1,9 @@
 ### __Welcome to the Esri Java Geometry Library wiki!__
 ## __Esri Java Geometry Library__
 
-[API Reference](http://esri.github.io/geometry-api-java/javadoc/overview-summary.html)
+[API Reference](https://esri.github.io/geometry-api-java/javadoc/overview-summary.html)
+
+[Samples @ https://github.com/Esri/samples-geometry-api-java](https://github.com/Esri/samples-geometry-api-java)
 
 * ##### **Native Geometry Types**
     _Geometries can have attributes Z, M, ID. All geometries support Affine Transformations in 2D space._
