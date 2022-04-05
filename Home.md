@@ -1,4 +1,4 @@
-### __Welcome to the Esri Java Geometry Library wiki!__
+[What is a simple polygon?](https://github.com/Esri/geometry-api-java/wiki/What-is-a-simple-polygon)### __Welcome to the Esri Java Geometry Library wiki!__
 ## __Esri Java Geometry Library__
 
 [API Reference](https://esri.github.io/geometry-api-java/javadoc/overview-summary.html)
@@ -45,6 +45,7 @@ In geometry-api-java, the geometry is planar with the exception of GeometryEngin
 
 
 * ##### **Validation**
+    * [What is a simple polygon?](https://github.com/Esri/geometry-api-java/wiki/What-is-a-simple-polygon)
     * [Simplify][] - validates and fixes the geometry to be correct for storage in geodatabase
     * [IsSimple][] - validates the geometry to be correct for storage in geodatabase
     * [Simplify with OGC restrictions][simplifyogc] - validates and fixes the geometry to be correct according to OGC rules
