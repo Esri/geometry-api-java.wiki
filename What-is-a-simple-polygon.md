@@ -1,13 +1,13 @@
 ## ESRI Simple polygon
-An Esri Simple polygon can be defined by the single following rule. The Esri Simple polygon is a polygon such that for every segment, the polygon exterior is unambiguously to the left of the segment and the polygon interior is unambiguously to the right of the segment.
+The Esri Simple polygon is a polygon such that for every segment the polygon exterior is unambiguously to the left of the segment, and the polygon interior is unambiguously to the right of the segment.
 
 As a result of the above property the following is also true for such polygons:
-* segments can touch other segments only at the end points,
-* segments have non-zero length,
-* outer rings are clockwise and holes are counterclockwise,
-* each polygon ring has non-zero area,
-* rings can't overlap,
-* rings can't have spikes.
+* segments can touch other segments only at the end points
+* segments have non-zero length
+* outer rings are clockwise and holes are counterclockwise
+* each polygon ring has non-zero area
+* rings can't overlap
+* rings can't have spikes
 
 Non OGC compliant properties:
 * _order of the rings does not matter, although after a call to Simplify, the polygon ring order will be established such that each exterior ring is followed by its holes_
@@ -25,12 +25,12 @@ An OGC Simple MultiPolygon is a collection of the OGC Simple Polygons such that 
 A ring is OGC simple if it it does not pass through the same point twice.
 
 As a result of the above properties the following is also true for OGC Simple MultiPolygon:
-* segments can touch other segments only at the end points,
-* segments have non-zero length,
-* outer rings are clockwise and holes are counterclockwise,
-* each polygon ring has non-zero area,
-* rings can't overlap,
-* rings can't have spikes,
+* segments can touch other segments only at the end points
+* segments have non-zero length
+* outer rings are clockwise and holes are counterclockwise
+* each polygon ring has non-zero area
+* rings can't overlap
+* rings can't have spikes
 * _rings can't be self-tangent._
 
 **IMPORTANT: Esri Polygon specification is sufficient to represent both MultiPolygon and Polygon of the OGC specification.**
