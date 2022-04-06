@@ -1,4 +1,4 @@
-[What is a simple polygon?](https://github.com/Esri/geometry-api-java/wiki/What-is-a-simple-polygon)### __Welcome to the Esri Java Geometry Library wiki!__
+### __Welcome to the Esri Java Geometry Library wiki!__
 ## __Esri Java Geometry Library__
 
 [API Reference](https://esri.github.io/geometry-api-java/javadoc/overview-summary.html)
