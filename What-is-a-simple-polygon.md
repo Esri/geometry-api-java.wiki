@@ -55,5 +55,5 @@ Most of the time, a polygon which is valid for Esri will be also valid for OGC, 
 ![OGC_V_Esri_SimplePoly](https://user-images.githubusercontent.com/4031186/161869062-4d02ba7d-3ebf-41c1-85a0-0cfc11915f17.png)
 
 * a. OGC MultiPolygon must consist of two rings - an exterior and a hole, because the rings must be simple, while Esri Polygon allows this to be either two rings, or a single ring that is self tangent.
-* b. OGC MultiPolygon must consist of two Polygons that touch, while Esri Polygon can be either two exterior rings, or one exterior ring with a hole. OGC does not allow this to be an exterior ring with a hole because then the interior would not be connected - it is impossible to draw a path from the left interior to the right interior without crossing the boundary.
+* b. OGC MultiPolygon must consist of two Polygons that touch, while Esri Polygon can be either two exterior rings, or one exterior ring with a hole, or a single ring which is self tangent two times. OGC does not allow this to be an exterior ring with a hole because then the interior would not be connected - it is impossible to draw a path from the left interior to the right interior without crossing the boundary.
 * c. OGC MultiPolygon consisting of two polygons that touch, while Esri Polygon could be either two exterior rings, or a single exterior ring which is self tangent.
