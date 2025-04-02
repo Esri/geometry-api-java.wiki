@@ -13,6 +13,10 @@ Non OGC compliant properties:
 * _order of the rings does not matter, although after a call to Simplify, the polygon ring order will be established such that each exterior ring is followed by its holes_
 * _rings can be self-tangent at vertices._
 
+### Clarification on self intersecting rings:
+![image](https://github.com/user-attachments/assets/7ce82c8d-71c1-4292-bfc9-bb7e89ca3097)
+
+
 ## OGC Simple MultiPolygon
 OGC specification defines Polygon and MultiPolygon types. In OGC spec, a MultiPolygon is a collection of one or more Polygons, while a Polygon consists of a single Exterior ring and zero or more holes. See [OGC Specifications, Simple Feature Access Part 1 - Common Architecture].(https://www.ogc.org/standards/sfa)
 
