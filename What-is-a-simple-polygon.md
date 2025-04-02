@@ -13,7 +13,7 @@ Non OGC compliant properties:
 * _order of the rings does not matter, although after a call to Simplify, the polygon ring order will be established such that each exterior ring is followed by its holes_
 * _rings can be self-tangent at vertices._
 
-### Clarification on self intersecting rings:
+### Clarification on self intersecting rings (the numbers are the vertex indices, and the arrows help to understand the direction of the segments):
 ![image](https://github.com/user-attachments/assets/7ce82c8d-71c1-4292-bfc9-bb7e89ca3097)
 
 
