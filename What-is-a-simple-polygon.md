@@ -32,7 +32,7 @@ A ring is OGC simple if it it does not pass through the same point twice.
 As a result of the above properties the following is also true for OGC Simple MultiPolygon:
 * segments can touch other segments only at the end points
 * segments have non-zero length
-* outer rings are clockwise and holes are counterclockwise
+* outer rings are counterclockwise and holes are clockwise
 * each polygon ring has non-zero area
 * rings can't overlap
 * rings can't have spikes
@@ -43,9 +43,9 @@ As a result of the above properties the following is also true for OGC Simple Mu
 **OGC Specification can be considered as an additional restrictions over the Esri specification. An OGC MultiPolygon or OGC Polygon which is OGC Simple is always also Esri Simple** That means one can use OGC method in Repair tool to repair geometries for Esri or use Operator_simplify_OGC to fix geometries and they will be Esri simple as well.
 
 ## Representing OGC Multipolygons using Esri Polygons
-Esri Polygons can represent OGC Multipolygons exactly. To ensure that Esri Polygon satisfies the OGC specification of Simple MultiPolygon, one ca use either Operator_simplify_OGC available in GeometryX, or use Repair Geometry tool in Geoprocessing with the OGC method.
+Esri Polygons can represent OGC Multipolygons exactly. To ensure that Esri Polygon satisfies the OGC specification of Simple MultiPolygon, one can use either Operator_simplify_OGC available in GeometryX, or use Repair Geometry tool in Geoprocessing with the OGC method.
 
-There is one important thing that needs to be taken into account when a user manually converts Esri polygon validated with OGC method. The Esri Polygons are always stored with the Exterior rings being clockwise and holes being counterclockwise, while the OGC specification says they need to be reversed. Therefore, when manually processing shapes, for OGC storage, one need to reverse the ring orienation and the result will be completely compatible with OGC spec.
+There is one important thing that needs to be taken into account when a user manually converts Esri polygon validated with OGC method. The Esri Polygons are always stored with the Exterior rings being clockwise and holes being counterclockwise, while the OGC specification says they need to be reversed. Therefore, when manually processing shapes, for OGC storage, one need to reverse the ring orientation and the result will be completely compatible with OGC spec.
 
 After the Esri polygon is repaired using the OGC method, its rings will be grouped to form OGC Polygons. To extract the OGC Polygons from the result MultiPolygon, iterate the rings. A ring with the positive area starts an OGC Polygon, then there are zero or more rings with negative area (holes), then when a ring with positive area is encountered, it means the next OGC Polygon, and so on. 
 
